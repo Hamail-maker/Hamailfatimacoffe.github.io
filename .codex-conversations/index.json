@@ -1,0 +1,13 @@
+{
+  "conversations": [
+    {
+      "id": "c0b7532e-e165-4540-930d-e3d11264b6e0",
+      "createdAt": 1775810355481,
+      "updatedAt": 1775810947600,
+      "messageCount": 8,
+      "isDefault": true,
+      "personalityId": "7415425d-855f-43cb-a6a8-978d0fc2038c"
+    }
+  ],
+  "defaultConversationId": "c0b7532e-e165-4540-930d-e3d11264b6e0"
+}
